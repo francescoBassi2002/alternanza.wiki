@@ -1,7 +1,7 @@
 # Temple rush
 
 
-1.  ### [The team]()
+1.  ### [The team](https://github.com/francescoBassi2002/alternanza/wiki/Team)
  
 1. ### [Our project]()
 
