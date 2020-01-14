@@ -13,7 +13,7 @@ C# Unity game developer
 C# Unity game developer and software version designer 
 
 ## 1. Francoise jeanette Roland Agbonsoine 
-![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
+![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_ago.jpg)
 
 
 [C#](https://it.wikipedia.org/wiki/C_sharp) DETTO IL MITO DI UNITY 
