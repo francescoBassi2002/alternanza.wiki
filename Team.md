@@ -1,9 +1,8 @@
-## 1. FaBrIziO AgBonSon!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+## 1. Yuri Armando
+![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_yuri.jpg)
 
-![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
+3D graphics designer and sound engineer
 
-
-[C#](https://it.wikipedia.org/wiki/C_sharp) Unity manager mc smashire
 ## 2. jacopo Van Cleff:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_cleef.jpg)
 
@@ -12,10 +11,13 @@ C# Unity game developer
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_bassi.jpg)
 
 C# Unity game developer and software version designer 
-## 4. Yurina:
-![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_yuri.jpg)
 
-3D graphics designer and sound engineer
+## 1. FaBrIziO AgBonSon!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
+
+
+[C#](https://it.wikipedia.org/wiki/C_sharp) Unity manager mc smashire
 ## 5. Paolo Acchiardi:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_doc.jpg)
 
