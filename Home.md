@@ -1,12 +1,10 @@
 # Temple rush
 
-#### Our team:
 
-Bassignana Francesco, Armando Yuri, Agbonson Fabrizio, Acchiardi Paolo,
-Shekhawat Karni, Armando Luca
+1. [### The team]()
  
-1. 
+1. [### Our project]()
 
-1.
+1. [### Materials]()
 
-1.
+1. [### Script]()
