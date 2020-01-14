@@ -1,4 +1,4 @@
-## 1. Nothing doing Agbo
+## 1.Agbo
 
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
 
@@ -12,7 +12,7 @@ C# Unity game developer
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_bassi.jpg)
 
 C# Unity game developer and software version designer 
-## 4. Yuri Armando:
+## 4. Yurina:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_yuri.jpg)
 
 3D graphics designer and sound engineer
