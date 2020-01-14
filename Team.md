@@ -1,6 +1,6 @@
-
-## 1. Fabrizio Agbonson:
+## 1. Unity Developers and sensor managers
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
+
 
 [C#](https://it.wikipedia.org/wiki/C_sharp) Unity game developer
 ## 2. jacopo Van Cleff:
@@ -10,7 +10,7 @@ C# Unity game developer
 ## 3. Francesco Bassignana:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_bassi.jpg)
 
-C# Unity game developer and software version desiner 
+C# Unity game developer and software version designer 
 ## 4. Yuri Armando:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_yuri.jpg)
 
@@ -26,4 +26,4 @@ C# Unity game developer and software version desiner
 ## 7. Karni Shekhawat:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_karni.jpg)
 
-3D models deigner
+3D models designer
