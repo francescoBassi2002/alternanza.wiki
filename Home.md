@@ -1,6 +1,6 @@
-#Temple rush
+# Temple rush
 
-####Our team:
+#### Our team:
 
 Bassignana Francesco, Armando Yuri, Agbonson Fabrizio, Acchiardi Paolo,
 Shekhawat Karni, Armando Luca
