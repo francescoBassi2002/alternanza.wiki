@@ -1,9 +1,9 @@
-## 1. Inutile Fabrizio
+## 1. FaBrIziO AgBonSon!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
 
 
-[C#](https://it.wikipedia.org/wiki/C_sharp) Unity non faccio niente
+[C#](https://it.wikipedia.org/wiki/C_sharp) Unity manager mc smashire
 ## 2. jacopo Van Cleff:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_cleef.jpg)
 
