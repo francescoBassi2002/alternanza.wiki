@@ -1,14 +1,15 @@
 # Introduction
 It's our pleasure to present you our new gama : " Name of the Game " 
-The consists of passing three levels to reach the final level, "The Boss Fight". 
-  ##### The detailed explanation of the levels are in the next points. 
+(It consists in passing three levels to reach the final level, "The Boss Fight".) 
+##### _The detailed explanation of the levels are in the next points. _
 
-1.  ### [The team](https://github.com/francescoBassi2002/alternanza/wiki/Team)
+
+1. ### [How we are](https://github.com/francescoBassi2002/alternanza/wiki/Team)
  
 1. ### [Our project]()
 
-1. ### [Materials]()
+1. ### [Tools]()
 
-1. ### [Script]()
+1. ### [Scripts]()
 
-1. ### [3d models]()
+1. ### [3D Elements]()
