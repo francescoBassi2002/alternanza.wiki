@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
 
 
-[C#](https://it.wikipedia.org/wiki/C_sharp) Unity game developer
+[C#](https://it.wikipedia.org/wiki/C_sharp) Unity non faccio niente
 ## 2. jacopo Van Cleff:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_cleef.jpg)
 
