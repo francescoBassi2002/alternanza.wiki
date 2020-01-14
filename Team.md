@@ -12,12 +12,11 @@ C# Unity game developer
 
 C# Unity game developer and software version designer 
 
-## 1. FaBrIziO AgBonSon!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
+## 1. Francoise jeanne Roland Agbonsonsoine
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_agbo.jpg)
 
 
-[C#](https://it.wikipedia.org/wiki/C_sharp) Unity manager mc smashire
+[C#](https://it.wikipedia.org/wiki/C_sharp) Unity manager 
 ## 5. Paolo Acchiardi:
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_doc.jpg)
 
