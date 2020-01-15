@@ -6,10 +6,10 @@ It's our pleasure to present to you our new game: " Fabri  non fa niente e cinci
 
 1. ### [Who we are](https://github.com/francescoBassi2002/alternanza/wiki/Who-we-are)
  
-1. ### [Our project]()
+1. ### [Our project](https://github.com/francescoBassi2002/alternanza/wiki/Our-project)
 
 1. ### [Tools](https://github.com/francescoBassi2002/alternanza/wiki/Tools)
 
-1. ### [Scripts]()
+1. ### [Scripts](https://github.com/francescoBassi2002/alternanza/wiki/Scripts)
 
-1. ### [3D Elements]()
+1. ### [3D Elements](https://github.com/francescoBassi2002/alternanza/wiki/3D-Elements)
