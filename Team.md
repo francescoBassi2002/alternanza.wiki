@@ -1,5 +1,9 @@
 ## 1. Yuri Armando
+![](https://github.com/ItzShekhawat/Alternanza_Game/blob/master/Foto_Group/Unity.jpeg)
+
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_yuri.jpg)
+
+
 
 3D graphics designer and sound engineer
 
