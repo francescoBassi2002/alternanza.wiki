@@ -1,10 +1,10 @@
 # Introduction
-It's our pleasure to present you our new gama : " Name of the Game " 
-(It consists in passing three levels to reach the final level, "The Boss Fight".) 
+It's our pleasure to present to you our new game: " Name of the Game " 
+(It consists of passing three levels to reach the final level, "The Boss Fight".) 
 ##### _The detailed explanation of the levels are in the next points. _
 
 
-1. ### [How we are](https://github.com/francescoBassi2002/alternanza/wiki/Team)
+1. ### [Who we are](https://github.com/francescoBassi2002/alternanza/wiki/Team)
  
 1. ### [Our project]()
 
