@@ -1,5 +1,6 @@
-## 1. Yuri Armando
-![](https://github.com/ItzShekhawat/Alternanza_Game/blob/master/Foto_Group/Unity.jpeg)
+## Fabrizio jean roland 
+![](https://github.com/ItzShekhawat/Alternanza_Game/blob/master/Foto_Group/Unity1.jpeg)
+
 
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_team/foto_yuri.jpg)
 
