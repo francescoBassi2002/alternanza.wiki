@@ -4,7 +4,7 @@ It's our pleasure to present to you our new game: " Name of the Game "
 ##### _The detailed explanation of the levels are in the next points. _
 
 
-1. ### [Who we are](https://github.com/francescoBassi2002/alternanza/wiki/Team)
+1. ### [Who we are](https://github.com/francescoBassi2002/alternanza/wiki/Who-we-are)
  
 1. ### [Our project]()
 
