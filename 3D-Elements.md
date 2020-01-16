@@ -2,7 +2,7 @@
 ![](https://github.com/ItzShekhawat/Alternanza_Game/blob/master/Foto_Group/robo.jpg)
 
 # Enemies : 
-![]()
+![](https://github.com/francescoBassi2002/alternanza/blob/master/MODELLI%203D/Minion/minion.png)
 [Click to Download]()
 
 # Boss : 
