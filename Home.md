@@ -1,8 +1,6 @@
 # Introduction
-It's our pleasure to present to you our new game: " Bug Life " 
-(It consists of passing three levels to reach the final level, "The Boss Fight".) 
-It's a fun game to play and enjoy in your free time and at the same time see the wonder the can be made by playing it with only your eyes and your mind. 
-##### _The detailed explanation of the levels are in the next points. _
+We proudly present to you our new game: " Bug Life " (Read the Project File to know more)  
+It's a fun game to play and enjoy in your free time and at the same time see how the use of sensors can give you more concentration than using a joystick. 
 
 
 1. ### [Who we are](https://github.com/francescoBassi2002/alternanza/wiki/Who-we-are)
