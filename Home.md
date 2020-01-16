@@ -1,5 +1,5 @@
 # Introduction
-It's our pleasure to present to you our new game: " Fabri  non fa niente e cincischia " 
+It's our pleasure to present to you our new game: " Bug Life " 
 (It consists of passing three levels to reach the final level, "The Boss Fight".) 
 It's a fun game to play and enjoy in your free time and at the same time see the wonder the can be made by playing it with only your eyes and your mind. 
 ##### _The detailed explanation of the levels are in the next points. _
