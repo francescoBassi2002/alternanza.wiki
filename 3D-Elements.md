@@ -14,5 +14,6 @@
 [Click to Download]()
 
 # Decoration : 
+![](https://github.com/francescoBassi2002/alternanza/blob/master/MODELLI%203D/ROCCIA/Roccia.png) 
 ![](https://github.com/francescoBassi2002/alternanza/tree/master/MODELLI%203D)
 [Click to see file]()
