@@ -1,12 +1,12 @@
 # Our sensor:
-## 1. Tobii
+* ## Tobii
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_sensori/tobii.jpg)
 
-Tobii sensor is a eyes' movement tracker. In the game this sensor let rotate the game visual 
+Tobii sensor is a eyes' movement tracker. In the game, this sensor lets rotate the game visually 
 
 
 
-## 2. Emotive
+* ## Emotive
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_sensori/Epoc-product-image.png)
 
-Emotive sensor is a sensor that receives a neurological signal inuput and returns a signal at a high or low logical level
+Emotiv sensor is a sensor that receives a neurological signal input and returns a signal at a high or low logical level
