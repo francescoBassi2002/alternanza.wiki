@@ -2,11 +2,12 @@
 * ## Tobii
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_sensori/tobii.jpg)
 
-Tobii sensor is an eye tracker. In the game, this sensor lets rotate the game visually 
+Tobii is a screen-based eye tracker, capturing gaze data at speeds up to 250 Hz. Our next generation of compact high-performance eye trackers. The information provided to the sensor is converted in coordinates on the screen and these coordinates are used to track the eyes of the player.
 
 
 ***
 * ## Emotive
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_sensori/Epoc-product-image.png)
 
-Emotiv headset sensor is capable of reading brain impulses con convert them in electrical signals that can go from 0(zero) to some X number. These signals then can be used for the intensity 
+EMOTIV EPOC+ is designed for scalable and contextual human brain research and provides access to high-quality raw EEG data with quick and easy use.
+Access high-quality raw EEG data
