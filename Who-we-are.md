@@ -1,7 +1,7 @@
-### Fabriçie Roland Janette Agbonsoine - Francesco Bassiana - Jacopo Van Cleff
+### Fabrizio Agbonson - Francesco Bassignana - Jacopo Van Cleeff
 ![](https://github.com/ItzShekhawat/Alternanza_Game/blob/master/Foto_Group/Unity1.jpeg)
 
-### Armuca Lando - Karni Singh Cous cousawhat
+### Luca Armando - Karni Shekhawat
 ![](https://github.com/ItzShekhawat/Alternanza_Game/blob/master/Foto_Group/Luca_Karni.jpeg)
 
 ### Paolo Acchiardi - Yuri Armando 
