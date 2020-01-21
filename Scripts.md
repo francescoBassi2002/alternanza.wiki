@@ -1,8 +1,10 @@
 ![](https://github.com/francescoBassi2002/alternanza/blob/master/scripts/script.jpg)
 [To see the Scripts](https://github.com/francescoBassi2002/alternanza/tree/master/scripts)
 ## Script Used : 
- [Camera](https://github.com/francescoBassi2002/alternanza/tree/master/scripts/Camera)
- [Aim]()
- [Player]()
-
+1. [Camera](https://github.com/francescoBassi2002/alternanza/tree/master/scripts/Camera)
+2. [Aim]()
+3. [Player](https://github.com/francescoBassi2002/alternanza/tree/master/scripts/Player)
+4. [Shoot]()
+5. [Spawn Enemy]()
+6. [Music]()
 
