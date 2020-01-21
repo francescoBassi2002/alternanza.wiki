@@ -1,1 +1,2 @@
--
+- Thanks to **Itis Mario Delpozzo** for providing us the tools used to make our project.
+- Thanks to **IIT** for proposing the project and helping us shape our idea.
