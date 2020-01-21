@@ -14,7 +14,11 @@ Access high-quality raw EEG data
 
 # Software Used : 
 * ## Unity
-[To Download](https://unity.com/)
+[Click to Download](https://unity.com/)
  
 1. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/0.jpg)
-2. ![]()
+2. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/1.jpg) Choose the Free version(If you want)
+
+* ## Blender
+[Click To Download](https://blender.org/)
+1. ![]()
