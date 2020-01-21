@@ -2,7 +2,7 @@
 [To see the Scripts](https://github.com/francescoBassi2002/alternanza/tree/master/scripts)
 ## Script Used : 
 1. [Camera](https://github.com/francescoBassi2002/alternanza/tree/master/scripts/Camera)
-2. [Aim]()
+2. [Aim](https://github.com/francescoBassi2002/alternanza/tree/master/scripts/InterCube)
 3. [Player](https://github.com/francescoBassi2002/alternanza/tree/master/scripts/Player)
 4. [Shoot]()
 5. [Spawn Enemy]()
