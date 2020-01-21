@@ -11,3 +11,10 @@ Tobii is a screen-based eye tracker, capturing gaze data at speeds up to 250 Hz.
 
 EMOTIV EPOC+ is designed for scalable and contextual human brain research and provides access to high-quality raw EEG data with quick and easy use.
 Access high-quality raw EEG data
+
+# Software Used : 
+* ## Unity
+[To Download](https://unity.com/)
+ 
+1. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/0.jpg)
+2. ![]()
