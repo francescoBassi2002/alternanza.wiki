@@ -16,7 +16,11 @@ Access high-quality raw EEG data
  
 1. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/0.jpg)
 2. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/1.jpg) Choose the Free version(If you want)
+
+_We Used Unity as a Game Engine to assemble the codes and the 3D models in one place for the creation of the game._  
 ***
 * ## Blender
 [Click To Download](https://blender.org/)
 1. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/00jpg.jpg) Open Source, so free to Download
+
+_Blender was used for the creation of the 3D models, like the boss, the blocks, the minions, logo etc...
