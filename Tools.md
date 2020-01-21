@@ -23,4 +23,4 @@ _We Used Unity as a Game Engine to assemble the codes and the 3D models in one p
 [Click To Download](https://blender.org/)
 1. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/00jpg.jpg) Open Source, so free to Download
 
-_Blender was used for the creation of the 3D models, like the boss, the blocks, the minions, logo etc...
+_Blender was used for the creation of the 3D models, like the boss, the blocks, the minions, logo etc... _ 
