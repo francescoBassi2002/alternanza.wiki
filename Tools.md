@@ -19,4 +19,4 @@ Access high-quality raw EEG data
 ***
 * ## Blender
 [Click To Download](https://blender.org/)
-1. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/00jpg.jpg)
+1. ![](https://github.com/francescoBassi2002/alternanza/blob/master/Software/00jpg.jpg) Open Source, so free to Download
