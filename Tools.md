@@ -2,7 +2,7 @@
 * ## Tobii
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_sensori/tobii.jpg)
 
-Tobii is a screen-based eye tracker, capturing gaze data at speeds up to 250 Hz. Our next generation of compact high-performance eye trackers. The information provided to the sensor is converted in coordinates on the screen and these coordinates are used to track the eyes of the player.
+Tobii is a screen-based eye tracker, capturing gaze data at speeds up to 250 Hz. The information provided to the sensor is converted in coordinates on the screen and these coordinates are used to track the eyes of the player.
 
 * ## Emotive
 ![](https://raw.githubusercontent.com/francescoBassi2002/alternanza/master/foto_sensori/Epoc-product-image.png)
